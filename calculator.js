@@ -25,3 +25,6 @@ console.log('5 + 3 =', add(5, 3));
 
 // Feature: add input validation
 function feature2() { return true; }
+
+// Feature: improve error messages
+function feature3() { return true; }
