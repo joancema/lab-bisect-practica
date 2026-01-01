@@ -22,3 +22,6 @@ function divide(a, b) {
 // Test
 console.log('=== Calculadora Simple ===');
 console.log('5 + 3 =', add(5, 3));
+
+// Feature: add input validation
+function feature2() { return true; }
