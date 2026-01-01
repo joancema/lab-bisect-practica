@@ -28,3 +28,6 @@ function feature2() { return true; }
 
 // Feature: improve error messages
 function feature3() { return true; }
+
+// Feature: add percentage function
+function feature4() { return true; }
