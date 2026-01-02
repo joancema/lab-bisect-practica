@@ -40,3 +40,6 @@ function feature6() { return true; }
 
 // Feature: add modulo operation
 function feature7() { return true; }
+
+// Feature: add absolute value
+function feature8() { return true; }
