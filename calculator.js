@@ -31,3 +31,6 @@ function feature3() { return true; }
 
 // Feature: add percentage function
 function feature4() { return true; }
+
+// Feature: add square root
+function feature5() { return true; }
