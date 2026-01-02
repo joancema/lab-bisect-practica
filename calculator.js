@@ -34,3 +34,6 @@ function feature4() { return true; }
 
 // Feature: add square root
 function feature5() { return true; }
+
+// Feature: add power function
+function feature6() { return true; }
