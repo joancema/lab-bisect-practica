@@ -37,3 +37,6 @@ function feature5() { return true; }
 
 // Feature: add power function
 function feature6() { return true; }
+
+// Feature: add modulo operation
+function feature7() { return true; }
