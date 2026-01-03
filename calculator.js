@@ -58,3 +58,6 @@ function feature12() { return true; }
 
 // Feature: add fibonacci
 function feature13() { return true; }
+
+// Feature: add prime checker
+function feature14() { return true; }
