@@ -52,3 +52,6 @@ function feature10() { return true; }
 
 // Feature: add average function
 function feature11() { return true; }
+
+// Feature: add factorial
+function feature12() { return true; }
