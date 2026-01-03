@@ -46,3 +46,6 @@ function feature8() { return true; }
 
 // Feature: add rounding functions
 function feature9() { return true; }
+
+// Feature: add min/max functions
+function feature10() { return true; }
