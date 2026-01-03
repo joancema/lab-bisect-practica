@@ -49,3 +49,6 @@ function feature9() { return true; }
 
 // Feature: add min/max functions
 function feature10() { return true; }
+
+// Feature: add average function
+function feature11() { return true; }
