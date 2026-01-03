@@ -55,3 +55,6 @@ function feature11() { return true; }
 
 // Feature: add factorial
 function feature12() { return true; }
+
+// Feature: add fibonacci
+function feature13() { return true; }
