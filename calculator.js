@@ -67,3 +67,6 @@ function feature15() { return true; }
 
 // Feature: add LCM function
 function feature16() { return true; }
+
+// Feature: add logarithm
+function feature17() { return true; }
