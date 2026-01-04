@@ -70,3 +70,6 @@ function feature16() { return true; }
 
 // Feature: add logarithm
 function feature17() { return true; }
+
+// Feature: add trigonometric sin
+function feature18() { return true; }
