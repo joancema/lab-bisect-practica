@@ -61,3 +61,6 @@ function feature13() { return true; }
 
 // Feature: add prime checker
 function feature14() { return true; }
+
+// Feature: add GCD function
+function feature15() { return true; }
