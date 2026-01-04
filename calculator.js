@@ -73,3 +73,6 @@ function feature17() { return true; }
 
 // Feature: add trigonometric sin
 function feature18() { return true; }
+
+// Feature: add trigonometric cos
+function feature19() { return true; }
