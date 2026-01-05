@@ -88,3 +88,6 @@ function feature22() { return true; }
 
 // Feature: add random number
 function feature23() { return true; }
+
+// Feature: add floor function
+function feature24() { return true; }
