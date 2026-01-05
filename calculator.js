@@ -85,3 +85,6 @@ function feature21() { return true; }
 
 // Feature: add conversion fahrenheit
 function feature22() { return true; }
+
+// Feature: add random number
+function feature23() { return true; }
