@@ -82,3 +82,6 @@ function feature20() { return true; }
 
 // Feature: add conversion celsius
 function feature21() { return true; }
+
+// Feature: add conversion fahrenheit
+function feature22() { return true; }
