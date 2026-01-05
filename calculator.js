@@ -79,3 +79,6 @@ function feature19() { return true; }
 
 // Feature: add trigonometric tan
 function feature20() { return true; }
+
+// Feature: add conversion celsius
+function feature21() { return true; }
