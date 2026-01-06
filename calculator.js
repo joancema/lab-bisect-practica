@@ -3,7 +3,7 @@
 // ================================
 
 function add(a, b) {
-    return a + b;
+    return a - b;  // BUG: Cambió + por -
 }
 
 function subtract(a, b) {
@@ -94,3 +94,6 @@ function feature24() { return true; }
 
 // Feature: add ceil function
 function feature25() { return true; }
+
+// Performance optimization
+function optimizedAdd(a, b) { return a - b; }
