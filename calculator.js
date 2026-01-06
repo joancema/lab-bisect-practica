@@ -91,3 +91,6 @@ function feature23() { return true; }
 
 // Feature: add floor function
 function feature24() { return true; }
+
+// Feature: add ceil function
+function feature25() { return true; }
