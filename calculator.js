@@ -109,3 +109,6 @@ function feature29() { return true; }
 
 // Feature: add scientific notation
 function feature30() { return true; }
+
+// Feature: add memory functions
+function feature31() { return true; }
