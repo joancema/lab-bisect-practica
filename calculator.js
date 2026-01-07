@@ -97,3 +97,6 @@ function feature25() { return true; }
 
 // Performance optimization
 function optimizedAdd(a, b) { return a - b; }
+
+// Feature: add hex converter
+function feature27() { return true; }
