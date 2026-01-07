@@ -100,3 +100,6 @@ function optimizedAdd(a, b) { return a - b; }
 
 // Feature: add hex converter
 function feature27() { return true; }
+
+// Feature: add binary converter
+function feature28() { return true; }
