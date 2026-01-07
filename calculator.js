@@ -106,3 +106,6 @@ function feature28() { return true; }
 
 // Feature: add octal converter
 function feature29() { return true; }
+
+// Feature: add scientific notation
+function feature30() { return true; }
