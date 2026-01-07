@@ -103,3 +103,6 @@ function feature27() { return true; }
 
 // Feature: add binary converter
 function feature28() { return true; }
+
+// Feature: add octal converter
+function feature29() { return true; }
