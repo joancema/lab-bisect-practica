@@ -121,3 +121,6 @@ function feature33() { return true; }
 
 // Feature: add redo operation
 function feature34() { return true; }
+
+// Feature: add copy result
+function feature35() { return true; }
