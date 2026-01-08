@@ -118,3 +118,6 @@ function feature32() { return true; }
 
 // Feature: add undo operation
 function feature33() { return true; }
+
+// Feature: add redo operation
+function feature34() { return true; }
