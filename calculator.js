@@ -112,3 +112,6 @@ function feature30() { return true; }
 
 // Feature: add memory functions
 function feature31() { return true; }
+
+// Feature: add history feature
+function feature32() { return true; }
