@@ -124,3 +124,6 @@ function feature34() { return true; }
 
 // Feature: add copy result
 function feature35() { return true; }
+
+// Feature: add paste value
+function feature36() { return true; }
