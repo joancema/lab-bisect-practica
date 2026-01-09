@@ -127,3 +127,6 @@ function feature35() { return true; }
 
 // Feature: add paste value
 function feature36() { return true; }
+
+// Feature: add keyboard shortcuts
+function feature37() { return true; }
