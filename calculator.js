@@ -139,3 +139,6 @@ function feature39() { return true; }
 
 // Feature: add custom themes
 function feature40() { return true; }
+
+// Feature: add export results
+function feature41() { return true; }
