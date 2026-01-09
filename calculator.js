@@ -130,3 +130,6 @@ function feature36() { return true; }
 
 // Feature: add keyboard shortcuts
 function feature37() { return true; }
+
+// Feature: add dark mode
+function feature38() { return true; }
