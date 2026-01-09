@@ -136,3 +136,6 @@ function feature38() { return true; }
 
 // Feature: add light mode
 function feature39() { return true; }
+
+// Feature: add custom themes
+function feature40() { return true; }
