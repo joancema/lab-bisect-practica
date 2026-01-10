@@ -154,3 +154,6 @@ function feature44() { return true; }
 
 // Feature: add unit converter
 function feature45() { return true; }
+
+// Feature: add currency converter
+function feature46() { return true; }
