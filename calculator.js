@@ -142,3 +142,6 @@ function feature40() { return true; }
 
 // Feature: add export results
 function feature41() { return true; }
+
+// Feature: add import data
+function feature42() { return true; }
