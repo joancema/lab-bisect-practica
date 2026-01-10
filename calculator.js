@@ -151,3 +151,6 @@ function feature43() { return true; }
 
 // Feature: add graphing basic
 function feature44() { return true; }
+
+// Feature: add unit converter
+function feature45() { return true; }
