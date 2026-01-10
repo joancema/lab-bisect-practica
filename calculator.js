@@ -148,3 +148,6 @@ function feature42() { return true; }
 
 // Feature: add statistics mode
 function feature43() { return true; }
+
+// Feature: add graphing basic
+function feature44() { return true; }
