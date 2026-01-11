@@ -157,3 +157,6 @@ function feature45() { return true; }
 
 // Feature: add currency converter
 function feature46() { return true; }
+
+// Feature: add date calculator
+function feature47() { return true; }
