@@ -166,3 +166,6 @@ function feature48() { return true; }
 
 // Feature: add BMI calculator
 function feature49() { return true; }
+
+// Feature: add loan calculator
+function feature50() { return true; }
