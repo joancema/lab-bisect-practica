@@ -163,3 +163,6 @@ function feature47() { return true; }
 
 // Feature: add time calculator
 function feature48() { return true; }
+
+// Feature: add BMI calculator
+function feature49() { return true; }
