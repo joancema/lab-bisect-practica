@@ -160,3 +160,6 @@ function feature46() { return true; }
 
 // Feature: add date calculator
 function feature47() { return true; }
+
+// Feature: add time calculator
+function feature48() { return true; }
